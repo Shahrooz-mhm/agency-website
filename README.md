@@ -9,7 +9,8 @@ This project was created to practice front-end web development and improve my HT
 ![Website Preview](preview.png)
 
 ## Live Demo
-https://github.com/Shahrooz-mhm/website-project-1.git
+
+[View Live Website](https://shahrooz-mhm.github.io/website-project-1/)
 
 ## Technologies Used
 - HTML5
