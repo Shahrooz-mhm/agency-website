@@ -10,8 +10,6 @@ This project was created to practice front-end web development and improve my HT
 
 ## Live Demo
 
-## Live Demo
-
 [View Live Website](https://shahrooz-mhm.github.io/agency-website/)
 
 ## Technologies Used
