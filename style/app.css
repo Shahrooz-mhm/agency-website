@@ -1,0 +1,579 @@
+
+html{
+    box-sizing: border-box;
+}
+
+* ,
+*::after ,
+*::before {
+    margin: 0;
+    box-sizing: inherit;
+    
+}
+
+@font-face {
+    font-family: "TTNorms-Light";
+    src: url(../fonts/TTNorms-Light.otf)
+    format("opentype");
+}
+
+@font-face {
+    font-family: "TTNorms-Medium";
+    src: url(../fonts/TTNorms-Medium.otf) 
+    format("opentype");
+}
+
+@font-face {
+    font-family: "TTTNorms-Regular";
+    src: url(../fonts/TTNorms-Regular.otf)
+    format("opentype");
+}
+
+@font-face {
+    font-family: "Times-new-roman-italic";
+    src: url(../fonts/Times-new-roman-italic.ttf)
+    format("truetype");
+}
+
+body{
+    font-family: "TTTNorms-Regular";
+}
+
+.container{
+    max-width: 80rem;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* header *************************************/
+
+.header__top{
+    display: flex;
+    padding-top: 1.5rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+}
+
+.nav img{
+    margin-right: 35px;
+}
+
+.nav a{
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    transition: all 120ms ease-in 80ms;
+}
+
+.header__link{
+    background-color: #0050c8;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 0.3rem;
+    transition: all 120ms ease-in 80ms;
+}
+
+.header__link:hover{
+    background-color: #1565C0;
+}
+
+.header__link a{
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.header__icon{
+    font-size: x-large;
+}
+
+.header__wrapper{
+    display: flex;
+    margin-top: 7rem;
+}
+
+.header__wrapper img{
+    display: flex;
+    flex-basis: 50%;
+}
+
+.text__wrapper{
+   flex-basis: 50%;
+   padding-right: 10rem;
+   align-self: center;
+   flex-wrap: wrap;
+}
+
+.text__wrapper h1{
+    line-height: 2.5rem;
+    color: #081d43;
+    font-weight: normal;
+    font-family: "TTNorms-Medium";
+}
+
+.text__wrapper p{
+    color: #6c7890;
+    line-height: 2rem;
+    flex-basis: 430px;
+    margin-top: 1.67rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.links__wrapper{
+    display: flex;
+    gap: 0.8rem;
+    text-align: center;
+    flex-wrap: wrap;
+
+}
+
+.btn1{
+    color: white;
+    padding: 0.8rem 1.5em;
+    background-color: #87bc25;
+    border-radius: 0.3rem;
+    text-decoration: none;
+    width: 10rem;
+    transition: all 120ms ease-in 80ms;
+}
+
+.btn1:hover{
+    background-color: #9bcb4a;
+}
+   
+.btn2{
+    color: white;
+    padding: 0.8rem 1.5em;
+    background-color:#0050c8;
+    border-radius: 0.3rem;
+    text-decoration: none;
+    width: 10rem;
+    transition: all 120ms ease-in 80ms;
+} 
+
+.btn2:hover{
+    background-color:#1565C0;
+}
+
+ 
+/* main **********************************************/
+
+
+.main h5{
+    text-align: center;
+    color: #6c7890;
+    padding-top: 8.3rem;
+    padding-bottom: 0.7rem;
+}
+
+.main h2{
+    text-align: center;
+    font-family: 'TTNorms-Medium';
+    font-weight: normal;
+    font-size: 1.8rem;
+    color: #081D43
+}
+
+.box__wrapper{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 3.7rem;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.box__wrapper h4{
+    color: #081D43;
+    padding-bottom: 1rem;
+}
+
+.box__wrapper p{
+    color: #6C7890;
+    line-height: 2rem;
+    max-width: 16rem;
+}
+
+.main__img{
+    display: block;
+    margin: 0 auto;
+    padding-top: 3.3rem;
+}
+
+/* comments ***************/
+
+.comments{
+    background-color: #2f5bea;
+    flex-basis: 890px;
+    margin: 5rem 0rem;
+}
+
+.comments h2 {
+    color: white;
+    text-align: center;
+    padding-top: 5rem;
+}
+
+.comments p {
+    color: white;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 1.5rem;
+    max-width: 28.3rem;
+    line-height: 1.8rem;
+    font-family: "TTNorms-Light";
+}
+
+.comments__wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.user__comments{
+    min-height: 18rem;
+    flex-basis: 20rem;
+    background-color: white;
+    border-radius: 0.3rem;
+    margin-top: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.user__text p{
+    font-family: "Times-new-roman-italic";
+    color: #7E8085;
+    line-height: 1.5rem;
+    padding: 1.3rem;
+    text-align:left;
+    text-align: justify;
+    flex-wrap: wrap;
+}
+
+.user__info{
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid #E8EBEF;
+    padding: 0.8rem 1.2rem;
+}
+
+.user__info p{
+    font-family: "TTTNorms-Regular";
+    color: black;
+    padding-top: 0;
+}
+
+.logoes{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 4rem;
+    gap: 6.4rem;
+    align-items: center;
+}
+
+.logoes img {
+    margin-bottom: 5rem;
+}
+
+/* portofilo ******************/
+
+.portofilo h5{
+    text-align: center;
+    color: #6C7890;
+    margin-top: -8rem;
+
+}
+
+.portofilo__photos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-between;
+    margin-top: 3rem;
+}
+
+.portofilo__photos img{
+    flex-basis: 23rem;
+    margin-bottom: 2rem;
+    border-radius: 0.3rem;
+    overflow: hidden;
+}
+
+.portofilo{
+    margin-bottom: 5rem;
+}
+
+
+/* footer *******************************************/
+
+
+.create{
+    background-color: #2C57E4;
+    padding: 6.5rem 1.8rem;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.create h3{
+    font-size: 1.6rem;
+    font-weight: normal;
+}
+
+.Email__wrapper{
+    background: #fff;
+    flex-basis: 22rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.3rem 0.3rem 0.3rem 1.5rem;
+    border-radius: 0.3rem;
+}
+
+.create input{
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+.create button{
+    background-color: #0050c8;
+    border: none;
+    outline: none;
+    padding: 1rem 1.5rem;
+    border-radius: 0.3rem;
+    cursor: pointer;
+}
+
+.copyright{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+}
+
+.copyright p{
+    color: #6C7890;
+    padding: 1rem 0;
+}
+
+
+
+/* media-query-respansive*********** */
+
+
+@media screen and (max-width:2400px) {
+
+    .header__icon{
+        display: none;
+    }
+}
+
+
+@media screen and (max-width:1200px) {
+
+    .header__icon{
+        display: none;
+    }
+
+    .portofilo .portofilo__photos img{
+        flex-basis: 23rem;
+    }
+
+    .portofilo__photos{
+        justify-content: center;
+        gap: 50px;
+    }
+
+    .main .logoes{
+        margin-bottom: 0px; gap: 4rem;
+    }
+}
+
+
+@media screen and (max-width:992px) {
+
+    .header__link{
+        display: none;
+    }
+
+    .header__wrapper{
+        flex-direction: column-reverse;
+    }
+
+    .header__top{
+        justify-content: center;
+    }
+
+    .header__wrapper img{
+        max-width: 60%;
+        margin-top: -40px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .text__wrapper{
+        flex-basis: 100%;
+        padding-right: 0rem;
+        flex-wrap: wrap;
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    .links__wrapper{
+        justify-content: center;
+    }
+    
+    .comments__wrapper .user__comments{
+        flex-basis: 20rem;
+        max-height: 12rem;
+        margin-top: 4rem;
+    }
+
+    .logoes img{
+        margin-top: 1rem; 
+        flex-direction: column;
+    }
+
+    .portofilo__photos{
+        gap: 40px;
+    }
+    
+    .portofilo .portofilo__photos img{
+        flex-basis: 23rem;
+    }
+
+    .footer h3{
+        max-width: 20rem;
+    }
+
+    .main .logoes{
+        margin-bottom: 0px; 
+        gap: 3rem;
+    }
+}
+
+
+@media screen and (max-width:768px) {
+
+    .header__icon{
+        display: block; 
+        cursor: pointer; 
+        align-items: center;
+    }
+
+    .header__top{
+        justify-content: space-between;
+    }
+
+    .nav a{
+        display: none;
+    }
+
+    .box1 , .box2 , .box3{
+        padding: 20px;
+    }
+
+    .comments__wrapper .user__comments{
+        flex-basis: 18rem;
+        max-height: 10rem; 
+        margin-top: 3rem;
+    }
+
+    .logoes{
+        
+    }
+
+    .portofilo__photos{
+        justify-content: center;
+        gap: 0px;
+    }
+
+    .footer h3{
+        max-width: 14rem;
+    }
+
+    .main .logoes{
+        margin-bottom: 0px; 
+        gap: 2rem;
+    }
+
+    .main .main__img{
+        max-width: 388px; 
+        max-height: 316px;
+    }
+
+    .create{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .create h3{
+        max-width: 100%;
+    }
+
+    .Email__wrapper{
+        margin-top: 30px;
+        flex-basis: 100%;
+    }
+
+}
+
+
+@media screen and (max-width:576px) {
+
+    .header__icon{
+        display: block; 
+        cursor: pointer; 
+        align-items: center;
+    }
+
+    .header__wrapper img{
+        max-width: 288px; 
+        max-height: 169px;
+    }
+
+    .main__img{
+        width: 488px; 
+        height: 369px;
+    }
+
+    .comments__wrapper .user__comments{
+        flex-basis: 15rem; 
+        max-height: 9rem; 
+        margin-top: 2rem;
+    }
+
+    .portofilo .portofilo__photos img{
+        flex-basis: 100%;
+    }
+
+    .footer h3{
+        max-width: 100%;
+        margin-bottom: 2.5rem;
+    }
+
+    .footer{
+        flex-direction: column;
+    }
+
+    .footer .create{
+        flex-basis: auto; 
+        width: 100%;
+    }
+
+}
