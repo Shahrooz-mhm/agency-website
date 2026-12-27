@@ -1,5 +1,3 @@
-# website-project-1
-
 # My First Website
 
 A responsive website built with HTML5 and CSS3.
@@ -11,7 +9,7 @@ This project was created to practice front-end web development and improve my HT
 ![Website Preview](preview.png)
 
 ## Live Demo
-[View Live Website](https://github.com/Shahrooz-mhm/website-project-1)
+https://github.com/Shahrooz-mhm/website-project-1.git
 
 ## Technologies Used
 - HTML5
