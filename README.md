@@ -25,7 +25,7 @@ This project was created to practice front-end web development and improve my HT
 - Organized file structure
 
 ## What I Learned
-- Building layouts with Flexbox and CSS Grid.
+- Building layouts with Flexbox.
 - Creating responsive web pages.
 - Using media queries for different screen sizes.
 - Working with images and custom fonts.
